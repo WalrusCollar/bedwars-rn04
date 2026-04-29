@@ -1,4 +1,4 @@
-
+bedwars Script custom is the best bedwars Script, featuring auto-sell and custom skins. Safe and powerful for all your needs.
 
 
 
